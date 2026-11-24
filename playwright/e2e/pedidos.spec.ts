@@ -1,4 +1,4 @@
-import { test } from '../support/fixtures'
+import { expect, test } from '../support/fixtures'
 
 import { gerarCodigoPedido } from '../support/helpers'
 
@@ -34,7 +34,7 @@ test.describe('Consultar Pedido', () => {
 
     // Assert
     await app.orderLockup.validateOrderDetails(order)
-    await app.orderLockup.validateStatusBadge(order.number, order.status)
+    await app.orderLockup.validateStatusBadge(order.status)
   })
 
   test('Deve consultar pedido REPROVADO', async ({ app }) => {
@@ -57,7 +57,7 @@ test.describe('Consultar Pedido', () => {
 
     // Assert
     await app.orderLockup.validateOrderDetails(order)
-    await app.orderLockup.validateStatusBadge(order.number, order.status)
+    await app.orderLockup.validateStatusBadge(order.status)
   })
 
   test('Deve consultar pedido EM ANALISE', async ({ app }) => {
@@ -80,7 +80,7 @@ test.describe('Consultar Pedido', () => {
 
     // Assert
     await app.orderLockup.validateOrderDetails(order)
-    await app.orderLockup.validateStatusBadge(order.number, order.status)
+    await app.orderLockup.validateStatusBadge(order.status)
   })
 
   test('Deve mostrar mensagem de erro quando o pedido nao é encontrado', async ({ app }) => {
@@ -98,6 +98,15 @@ test.describe('Consultar Pedido', () => {
 
     await app.orderLockup.searchOrder(orderCode)
     await app.orderLockup.validateOrderNotFound()
+  })
+
+  test('Deve manter o campo buscar pedido deshabilitado mesmo ao inserir espaços em branco', async ({ app, page }) => {
+
+    const button = app.orderLockup.elements.searchButton
+    await expect(button).toBeDisabled()
+    
+    await app.orderLockup.elements.orderInput.fill('     ')    
+    await expect(button).toBeDisabled()
   })
 
 })
