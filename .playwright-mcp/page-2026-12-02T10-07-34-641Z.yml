@@ -1,0 +1,56 @@
+- generic [ref=f1e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=f1e745]:
+    - generic [ref=f1e747]:
+      - heading "Velô Motors" [level=2] [ref=f1e749]
+      - img "Velô Sprint - glacier-blue with aero wheels" [ref=f1e752]
+    - generic [ref=f1e754]:
+      - generic [ref=f1e755]:
+        - generic [ref=f1e756]:
+          - paragraph [ref=f1e757]: Configure seu
+          - heading "Velô Sprint" [level=1] [ref=f1e758]
+        - link [ref=f1e759] [cursor=pointer]:
+          - /url: /
+          - img "Velô" [ref=f1e760]
+      - generic [ref=f1e761]:
+        - generic [ref=f1e762]:
+          - heading "Cor" [level=3] [ref=f1e763]
+          - generic [ref=f1e764]:
+            - button "Glacier Blue" [ref=f1e765] [cursor=pointer]
+            - button "Midnight Black" [ref=f1e768] [cursor=pointer]
+            - button "Lunar White" [ref=f1e771] [cursor=pointer]
+        - generic [ref=f1e774]:
+          - heading "Rodas" [level=3] [ref=f1e775]
+          - button "Aero Wheels aero Incluso" [ref=f1e776] [cursor=pointer]:
+            - generic [ref=f1e780]:
+              - paragraph [ref=f1e781]: Aero Wheels
+              - paragraph [ref=f1e782]: aero
+            - generic [ref=f1e783]: Incluso
+          - button "Sport Wheels sport + R$ 2.000,00" [ref=f1e784] [cursor=pointer]:
+            - generic [ref=f1e788]:
+              - paragraph [ref=f1e789]: Sport Wheels
+              - paragraph [ref=f1e790]: sport
+            - generic [ref=f1e791]: + R$ 2.000,00
+        - generic [ref=f1e792]:
+          - heading "Opcionais" [level=3] [ref=f1e793]
+          - generic [ref=f1e794] [cursor=pointer]:
+            - checkbox "Precision Park + R$ 5.500,00 Sistema avançado de estacionamento totalmente autônomo, capaz de identificar vagas e realizar manobras com precisão e segurança." [ref=f1e795]
+            - generic [ref=f1e796]:
+              - generic [ref=f1e797]:
+                - generic [ref=f1e798]: Precision Park
+                - generic [ref=f1e799]: + R$ 5.500,00
+              - paragraph [ref=f1e800]: Sistema avançado de estacionamento totalmente autônomo, capaz de identificar vagas e realizar manobras com precisão e segurança.
+          - generic [ref=f1e801] [cursor=pointer]:
+            - checkbox "Flux Capacitor + R$ 5.000,00 Estação de recarga doméstica de alta performance, projetada para oferecer carregamento ultra-rápido, eficiente e seguro." [ref=f1e802]
+            - generic [ref=f1e803]:
+              - generic [ref=f1e804]:
+                - generic [ref=f1e805]: Flux Capacitor
+                - generic [ref=f1e806]: + R$ 5.000,00
+              - paragraph [ref=f1e807]: Estação de recarga doméstica de alta performance, projetada para oferecer carregamento ultra-rápido, eficiente e seguro.
+      - generic [ref=f1e808]:
+        - generic [ref=f1e809]:
+          - generic [ref=f1e810]: Preço de Venda
+          - generic [ref=f1e811]: R$ 40.000,00
+        - button "Monte o Seu" [ref=f1e812] [cursor=pointer]

@@ -12,7 +12,7 @@ import { OrderDetailsExpected } from '../support/actions/orderLockupActions'
 test.describe('Consultar Pedido', () => {
 
   test.beforeEach(async ({ app }) => {
-    await app.orderLockup.open()        
+    await app.orderLockup.open()
   })
 
   test('Deve consultar pedido APROVADO', async ({ app }) => {
@@ -104,8 +104,8 @@ test.describe('Consultar Pedido', () => {
 
     const button = app.orderLockup.elements.searchButton
     await expect(button).toBeDisabled()
-    
-    await app.orderLockup.elements.orderInput.fill('     ')    
+
+    await app.orderLockup.elements.orderInput.fill('     ')
     await expect(button).toBeDisabled()
   })
 

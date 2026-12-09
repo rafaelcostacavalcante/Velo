@@ -1,0 +1,157 @@
+- generic [ref=f1e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=f1e813]:
+    - banner [ref=f1e814]:
+      - generic [ref=f1e816]:
+        - link [ref=f1e817] [cursor=pointer]:
+          - /url: /
+          - img "Velô" [ref=f1e818]
+        - navigation [ref=f1e819]:
+          - link "Consultar Pedido" [ref=f1e820] [cursor=pointer]:
+            - /url: /lookup
+          - link "Configure o Seu" [ref=f1e821] [cursor=pointer]:
+            - /url: /configure
+    - main [ref=f1e822]:
+      - generic [ref=f1e827]:
+        - generic [ref=f1e828]: Novo Modelo 2026
+        - heading "Velô Sprint" [level=1] [ref=f1e832]
+        - paragraph [ref=f1e833]: Performance redefinida. Design que inspira. Configure seu Velô Sprint e experimente o futuro da mobilidade elétrica.
+        - link "Configure Agora" [ref=f1e835] [cursor=pointer]:
+          - /url: /configure
+        - generic [ref=f1e836]:
+          - generic [ref=f1e837]:
+            - paragraph [ref=f1e838]: "450"
+            - paragraph [ref=f1e839]: km de autonomia
+          - generic [ref=f1e840]:
+            - paragraph [ref=f1e841]: 3.2s
+            - paragraph [ref=f1e842]: 0-100 km/h
+          - generic [ref=f1e843]:
+            - paragraph [ref=f1e844]: "500"
+            - paragraph [ref=f1e845]: cv de potência
+      - generic [ref=f1e847]:
+        - generic [ref=f1e848]:
+          - heading "Especificações Técnicas" [level=2] [ref=f1e849]
+          - paragraph [ref=f1e850]: O Velô Sprint combina tecnologia de ponta com design sofisticado para entregar uma experiência de condução incomparável.
+        - generic [ref=f1e851]:
+          - generic [ref=f1e852]:
+            - heading "Bateria" [level=3] [ref=f1e856]
+            - paragraph [ref=f1e857]: 100 kWh
+            - paragraph [ref=f1e858]: Bateria de alta densidade com tecnologia de última geração
+          - generic [ref=f1e859]:
+            - heading "Velocidade Máxima" [level=3] [ref=f1e864]
+            - paragraph [ref=f1e865]: 250 km/h
+            - paragraph [ref=f1e866]: Performance limitada eletronicamente para sua segurança
+          - generic [ref=f1e867]:
+            - heading "Carregamento Rápido" [level=3] [ref=f1e871]
+            - paragraph [ref=f1e872]: 40 min
+            - paragraph [ref=f1e873]: De 10% a 80% em carregadores de 350kW
+          - generic [ref=f1e874]:
+            - heading "Segurança" [level=3] [ref=f1e878]
+            - paragraph [ref=f1e879]: 5 Estrelas
+            - paragraph [ref=f1e880]: Classificação máxima no Latin NCAP
+          - generic [ref=f1e881]:
+            - heading "Tecnologia" [level=3] [ref=f1e886]
+            - paragraph [ref=f1e887]: VelôOS 3.0
+            - paragraph [ref=f1e888]: Sistema operacional com atualizações OTA
+          - generic [ref=f1e889]:
+            - heading "Aerodinâmica" [level=3] [ref=f1e895]
+            - paragraph [ref=f1e896]: Cx 0.21
+            - paragraph [ref=f1e897]: Coeficiente de arrasto líder da categoria
+        - generic [ref=f1e899]:
+          - generic [ref=f1e900]:
+            - paragraph [ref=f1e901]: 450 km
+            - paragraph [ref=f1e902]: Autonomia WLTP
+          - generic [ref=f1e903]:
+            - paragraph [ref=f1e904]: AWD
+            - paragraph [ref=f1e905]: Tração Integral
+          - generic [ref=f1e906]:
+            - paragraph [ref=f1e907]: 760 Nm
+            - paragraph [ref=f1e908]: Torque Máximo
+          - generic [ref=f1e909]:
+            - paragraph [ref=f1e910]: 2.100 kg
+            - paragraph [ref=f1e911]: Peso Total
+      - generic [ref=f1e914]:
+        - img "Velô Sprint Midnight Black" [ref=f1e916]
+        - generic [ref=f1e917]:
+          - heading "Pronto para o Futuro?" [level=2] [ref=f1e918]
+          - paragraph [ref=f1e919]: Configure seu Velô Sprint do seu jeito. Escolha cores, interiores e rodas para criar o veículo perfeito para você.
+          - generic [ref=f1e920]:
+            - generic [ref=f1e921]: A partir de
+            - generic [ref=f1e922]: R$ 40.000
+          - link "Monte o Seu Agora" [ref=f1e923] [cursor=pointer]:
+            - /url: /configure
+      - generic [ref=f1e925]:
+        - generic [ref=f1e926]:
+          - heading "Perguntas Frequentes" [level=2] [ref=f1e927]
+          - paragraph [ref=f1e928]: Tire suas dúvidas sobre o Velô Sprint e descubra por que ele é a escolha certa para você.
+        - generic [ref=f1e930]:
+          - heading [level=3] [ref=f1e932]:
+            - button "Qual é a autonomia real do Velô Sprint?" [ref=f1e933] [cursor=pointer]
+          - heading [level=3] [ref=f1e937]:
+            - button "Quanto tempo leva para carregar completamente?" [ref=f1e938] [cursor=pointer]
+          - heading [level=3] [ref=f1e942]:
+            - button "O Velô Sprint possui garantia?" [ref=f1e943] [cursor=pointer]
+          - heading [level=3] [ref=f1e947]:
+            - button "Posso fazer test-drive antes de comprar?" [ref=f1e948] [cursor=pointer]
+          - heading [level=3] [ref=f1e952]:
+            - button "Quais são as opções de financiamento?" [ref=f1e953] [cursor=pointer]
+          - heading [level=3] [ref=f1e957]:
+            - button "Como funciona a manutenção de um veículo elétrico?" [ref=f1e958] [cursor=pointer]
+    - contentinfo [ref=f1e961]:
+      - generic [ref=f1e962]:
+        - generic [ref=f1e963]:
+          - generic [ref=f1e964]:
+            - img "Velô" [ref=f1e965]
+            - paragraph [ref=f1e966]: Redefinindo a mobilidade elétrica com design, performance e tecnologia de ponta.
+            - generic [ref=f1e967]:
+              - link "Instagram" [ref=f1e968] [cursor=pointer]:
+                - /url: "#"
+              - link "Facebook" [ref=f1e972] [cursor=pointer]:
+                - /url: "#"
+              - link "Youtube" [ref=f1e975] [cursor=pointer]:
+                - /url: "#"
+              - link "LinkedIn" [ref=f1e979] [cursor=pointer]:
+                - /url: "#"
+          - generic [ref=f1e984]:
+            - heading "Modelos" [level=4] [ref=f1e985]
+            - list [ref=f1e986]:
+              - listitem [ref=f1e987]:
+                - link "Velô Sprint" [ref=f1e988] [cursor=pointer]:
+                  - /url: /configure
+              - listitem [ref=f1e989]: Velô Touring (Em breve)
+              - listitem [ref=f1e990]: Velô Urban (Em breve)
+          - generic [ref=f1e991]:
+            - heading "Suporte" [level=4] [ref=f1e992]
+            - list [ref=f1e993]:
+              - listitem [ref=f1e994]:
+                - link "FAQ" [ref=f1e995] [cursor=pointer]:
+                  - /url: "#faq"
+              - listitem [ref=f1e996]:
+                - link "Contato" [ref=f1e997] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=f1e998]:
+                - link "Assistência 24h" [ref=f1e999] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=f1e1000]:
+                - link "Rede de Carregadores" [ref=f1e1001] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=f1e1002]:
+            - heading "Legal" [level=4] [ref=f1e1003]
+            - list [ref=f1e1004]:
+              - listitem [ref=f1e1005]:
+                - link "Termos de Uso" [ref=f1e1006] [cursor=pointer]:
+                  - /url: /termos
+              - listitem [ref=f1e1007]:
+                - link "Política de Privacidade" [ref=f1e1008] [cursor=pointer]:
+                  - /url: /privacidade
+              - listitem [ref=f1e1009]:
+                - link "Cookies" [ref=f1e1010] [cursor=pointer]:
+                  - /url: "#"
+        - generic [ref=f1e1011]:
+          - paragraph [ref=f1e1012]: © 2025 Velô Motors. Todos os direitos reservados.
+          - paragraph [ref=f1e1013]:
+            - text: Feito com ❤️ e muito ☕️ por
+            - link "Papito" [ref=f1e1014] [cursor=pointer]:
+              - /url: https://fernandopapito.com
