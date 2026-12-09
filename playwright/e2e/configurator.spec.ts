@@ -10,7 +10,7 @@ test.describe('Configurador de Veículo - Precificação', () => {
     await app.configurator.validateInitialState()
   })
 
-  test('CT12 - Combinação múltipla de rodas e opcionais com valor acumulado', async ({ app }) => {
+  test('Combinação múltipla de rodas e opcionais com valor acumulado', async ({ app }) => {
     // Passo 1: Selecionar as rodas "Sport Wheels" (+ R$ 2.000,00)
     await app.configurator.selectWheel('sport')
     await app.configurator.validateTotalPrice('R$ 42.000,00')
